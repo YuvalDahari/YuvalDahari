@@ -14,4 +14,4 @@ Outside of work, I׳m volunteering weekly at a nursing home for over a decade. T
 ---
 
 ## 🤝 Connect  
-- LinkedIn: [Yuval Dahari](https://www.linkedin.com/in/yuval-dahari/)
+LinkedIn: [Yuval Dahari](https://www.linkedin.com/in/yuval-dahari/)

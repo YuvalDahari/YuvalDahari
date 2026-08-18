@@ -3,39 +3,13 @@
 ---
 
 ## 🚀 About Me  
-I’m a Software Engineer specializing in backend systems and applied AI.
+I'm an AI Engineer with a strong background in software engineering, automation, and data platforms, currently focused on Agentic AI and LLM systems. I thrive on solving complex problems, building practical solutions, and turning ideas into real-world impact.
 
-I build scalable systems in Python and Java and lead impactful AI initiatives that improve engineering efficiency. I enjoy designing clean architectures, automating complex workflows, and turning research-driven ideas into practical, production-ready solutions.
+My journey bridges academic AI research in multi-agent decision-making with hands-on industry experience building production systems, developer tools, and data pipelines. I enjoy taking ownership of projects from concept to production, ensuring that technology creates value for the people who use it.
 
-I have hands-on experience in Deep Learning and Generative AI, including work on improving text-to-image generation using diffusion models. I also developed an AI-driven web platform for experimental research, implementing intelligent agents that interact with human players using search algorithms and Game Theory.
+Beyond writing code, I am passionate about knowledge sharing, whether through authoring technical guides or helping teams adopt new ideas. Leadership has also been a consistent thread in my journey, from serving as Chair of the Student Union during my academic years to leading technical initiatives and production support in the industry. These experiences taught me that meaningful impact comes from helping the whole team succeed.
 
-Beyond technology, I’ve served as Chair of the Computer Science Student Council and as a board member of the Student Union. I also lead a weekly volunteer program at a nursing home — a commitment I’ve maintained for over a decade.
-
-I’m passionate about Software Engineering and AI, and always interested in building systems that create real impact.
-
----
-
-## 🔧 Technical Skills  
-
-**Languages**  
-Python, Java, C/C++, JavaScript  
-
-**Backend & Infrastructure**  
-REST APIs, Microservices, Docker, MySQL, MongoDB, Git  
-
-**AI & Machine Learning**  
-PyTorch, Deep Learning, Generative AI, LLMs, Reinforcement Learning, Optimization Algorithms  
-
----
-
-## 💻 Selected Projects  
-
-### 🧠 Co-op Game  
-AI-driven web platform leveraging search algorithms and Game Theory to create adaptive gameplay.  
-Built with Phaser 3, React, and JavaScript, serving as a research tool for analyzing collaborative decision-making.
-
-### 📊 EM Clustering Algorithm  
-Implemented Expectation-Maximization for article classification (61.5% accuracy) and analyzed performance using perplexity and confusion matrices.
+Outside of work, I׳m volunteering weekly at a nursing home for over a decade. This experience continues to deeply shape my perspective on responsibility, empathy, and service. I believe that great technology is ultimately about people. I’m always open to connecting with people who are passionate about building impactful solutions.
 
 ---
 

@@ -3,13 +3,13 @@
 ---
 
 ## 🚀 About Me  
-I'm an AI Engineer with a strong background in software engineering, automation, and data platforms, currently focused on Agentic AI and LLM systems. I thrive on solving complex problems, building practical solutions, and turning ideas into real-world impact.
+Hi, I’m Yuval, an AI Engineer with a strong software engineering background, specializing in Agentic AI, LLM systems, and AI infrastructure.
 
-My journey bridges academic AI research in multi-agent decision-making with hands-on industry experience building production systems, developer tools, and data pipelines. I enjoy taking ownership of projects from concept to production, ensuring that technology creates value for the people who use it.
+My work focuses on taking complex AI ideas from concept to production, from autonomous agent workflows and multi-agent architectures to LLM orchestration, evaluation, and performance and cost optimization. My background bridges academic AI research in multi-agent decision-making with hands-on industry experience building scalable AI platforms, developer tools, and data pipelines.
 
-Beyond writing code, I am passionate about knowledge sharing, whether through authoring technical guides or helping teams adopt new ideas. Leadership has also been a consistent thread in my journey, from serving as Chair of the Student Union during my academic years to leading technical initiatives and production support in the industry. These experiences taught me that meaningful impact comes from helping the whole team succeed.
+Beyond writing code, I’m passionate about knowledge sharing and leadership, from serving as Chairman of the Student Union Board of Directors to authoring technical articles and leading engineering initiatives. I believe meaningful impact comes from taking ownership and helping the whole team succeed.
 
-Outside of work, I׳m volunteering weekly at a nursing home for over a decade. This experience continues to deeply shape my perspective on responsibility, empathy, and service. I believe that great technology is ultimately about people. I’m always open to connecting with people who are passionate about building impactful solutions.
+Outside of work, I’ve been volunteering weekly at a nursing home for over a decade, an experience that continues to shape my perspective on responsibility and empathy. I’m always happy to connect with people passionate about AI, engineering, and building impactful solutions.
 
 ---
 
